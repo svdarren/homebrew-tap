@@ -7,6 +7,7 @@ cask "storvey" do
   desc "Storage survey for macOS"
   homepage "https://github.com/svdarren/homebrew-tap"
 
+  depends_on arch: :arm64
   depends_on macos: ">= :sonoma"
 
   app "Storvey.app"
