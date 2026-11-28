@@ -1,6 +1,6 @@
 cask "storvey" do
-  version "0.1.0"
-  sha256 "ce58e43ac21b799c62e324128a50e7bceafa6bc79e2ea03be98de4097dba3aa1"
+  version "0.1.1"
+  sha256 "3439e59df1a89d718cd6b525181a1500b30adabeae8783db5fb83d7d6b1e6d85"
 
   url "https://github.com/svdarren/homebrew-tap/releases/download/storvey-v#{version}/Storvey-#{version}.zip"
   name "Storvey"
