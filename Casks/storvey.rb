@@ -8,13 +8,13 @@ cask "storvey" do
   homepage "https://github.com/svdarren/homebrew-tap"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Storvey.app"
   binary "#{appdir}/Storvey.app/Contents/MacOS/storvey"
 
   # Signed ad hoc, not notarized: without this, Gatekeeper refuses the first launch.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Storvey.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Storvey.app"]
   end
 end
